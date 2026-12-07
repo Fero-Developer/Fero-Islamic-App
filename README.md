@@ -19,9 +19,9 @@ An offline-first, cross-platform Islamic mobile application built with **Flutter
 ## 📸 Screenshots & Demo
 > *(Replace these placeholders with 3–4 screenshots from your device stored in a `screenshots/` folder in this public repo)*
 
-| Home Screen | Reading View | Settings & Customization |
+| Home Screen | Reading View | Azkar | Sebha
 | :---: | :---: | :---: |
-| <img src="screenshots/1.JPG" width="220" /> | <img src="screenshots/2.JPG" width="220" /> | <img src="screenshots/3.JPG" width="220" /> | <img src="screenshots/4.JPG" width="220" />  | <img src="screenshots/5.JPG" width="220" /> | <img src="screenshots/6.JPG" width="220" /> | <img src="screenshots/7.JPG" width="220" />
+| <img src="screenshots/1.jpg" width="220" /> | <img src="screenshots/2.jpg" width="220" /> | <img src="screenshots/3.jpg" width="220" /> | <img src="screenshots/4.jpg" width="220" />  | <img src="screenshots/5.jpg" width="220" /> | <img src="screenshots/6.jpg" width="220" /> | <img src="screenshots/7.jpg" width="220" />
 
 ---
 
