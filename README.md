@@ -39,7 +39,8 @@ To protect intellectual property and prevent unauthorized store clones, the sour
 * **Trademark & Assets:** The Fero Islamic App name, logo, and custom visual assets are proprietary and may not be redistributed or republished.
 
 ---
-
+## Stores
+* **playstore:** [https://play.google.com/store/apps/details?id=com.fero.islamic_app&pcampaignid=web_share]
 ## 📬 Contact
 * **Developer:** Fares
 * **LinkedIn:** [www.linkedin.com/in/fero-developer]
